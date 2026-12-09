@@ -143,3 +143,10 @@ This project provided practical experience in working with retail and e-commerce
 It demonstrates how raw business data can be examined, cleaned, validated and transformed into structured analytical outputs. The final dashboard brings together the prepared data to support a clearer understanding of sales performance and customer behaviour.
 
 The project also demonstrates the importance of data quality, careful validation and preserving records when the available information is insufficient to confirm an error.
+
+## 📂 Project Files
+
+### Excel Workbook
+The completed Excel workbook contains all exercises (1–10), supporting analysis worksheets, and the final dashboard.
+
+[View / Download Excel Workbook](https://drive.google.com/drive/folders/1e91t1elYMF75YQZS8jitpZLsAj0alJC1?usp=sharing)
