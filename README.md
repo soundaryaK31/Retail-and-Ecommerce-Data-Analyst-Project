@@ -10,10 +10,11 @@ The main objective is to transform raw transactional data into structured, analy
 
 ## Tools Used
 
-- Microsoft Excel 2013
+- Microsoft Excel 
 - Excel formulas and functions
 - Pivot-based analysis and charts, where applicable
 - Excel Dashboard
+- VBA (Visual Basic for Applications) – Macro Automation.
 
 ## Project Objectives
 
@@ -48,6 +49,7 @@ The project was completed through the following exercises.
 | Exercise 10 | Advanced Retail Data Analysis |
 | Exercise 10E | Excel Dashboard |
 
+
 ### Advanced Analysis – Exercise 10
 
 Exercise 10 includes five analytical outputs:
@@ -57,6 +59,12 @@ Exercise 10 includes five analytical outputs:
 3. **Rolling Averages:** Calculated 7-day and 30-day rolling averages to examine daily sales patterns.
 4. **Customer Cohort Retention:** Analysed customer activity across Month 0 to Month 24 based on customer joining month.
 5. **Customer RFM Analysis:** Calculated Recency, Frequency and Monetary metrics to understand customer purchasing behaviour.
+6. **VBA Automation:**
+        - Created a Refresh Dashboard macro.
+        - Created a Go To Dashboard macro for worksheet navigation.
+        - Added buttons to execute the macros directly from the workbook.
+        - Used VBA to improve dashboard usability and navigation.
+        - Power Pivot and DAX were not used.
 
 ## Data Preparation and Analysis
 
